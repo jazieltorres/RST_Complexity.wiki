@@ -1,1 +1,1 @@
-Welcome to the RST wiki!
+Here you will find documentation about the all the functions utilized in this project. 
